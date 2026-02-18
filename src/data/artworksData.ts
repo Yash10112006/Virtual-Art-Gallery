@@ -1,0 +1,68 @@
+const artworksData = [
+  {
+    id: 1,
+    title: "Cosmic Synthesis",
+    artist: "Elena Wang",
+    price: "₹2,09,900",
+    image: "/images/Art_1.jpg",
+    tags: ["digital", "abstract"],
+  },
+  {
+    id: 2,
+    title: "Urban Reflections",
+    artist: "David Kim",
+    price: "₹1,54,212",
+    image: "/images/Art_2.jpg",
+    tags: ["photography", "urban"],
+  },
+  {
+    id: 3,
+    title: "Silent Echo",
+    artist: "Maria Rodriguez",
+    price: "₹2,74,118",
+    image: "/images/Art_3.avif",
+    tags: ["painting", "abstract"],
+  },
+  {
+    id: 4,
+    title: "Forbidden Garden",
+    artist: "Hiroshi Tanaka",
+    price: "₹3,85,478",
+    image: "/images/Art_4.avif",
+    tags: ["painting", "surreal"],
+  },
+  {
+    id: 5,
+    title: "Digital Genesis",
+    artist: "Alex Chen",
+    price: "₹1,67,040",
+    image: "/images/Art_5.avif",
+    tags: ["digital", "geometric"],
+  },
+  {
+    id: 6,
+    title: "Morning Solitude",
+    artist: "Sarah Johnson",
+    price: "₹2,39,853",
+    image: "/images/Art_6.avif",
+    tags: ["photography", "nature"],
+  },
+  {
+    id: 7,
+    title: "Neon Memories",
+    artist: "Ryan Parker",
+    price: "₹1,79,890",
+    image: "/images/Art_7.avif",
+    tags: ["digital", "urban"],
+  },
+  {
+    id: 8,
+    title: "Liquid Dreams",
+    artist: "Sophia Reynolds",
+    price: "₹3,08,383",
+    image: "/images/Art_8.avif",
+    tags: ["painting", "abstract"],
+  },
+];
+
+export default artworksData;
